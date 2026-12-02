@@ -5,6 +5,9 @@ built on-device with `aapt + javac + d8 + apksigner` (no Gradle, no AndroidX).
 
 APK: `BackyardMonsters.apk` · package `com.antigem.bymr` · minSdk 24 · targetSdk 35.
 
+**Download:** [release v1.0.0](https://github.com/Gilanoix31/bymr-android/releases/tag/v1.0.0) →
+`BackyardMonsters-1.0.apk`.
+
 ## What the site actually is
 
 | Piece | Finding |
